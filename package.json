@@ -6,9 +6,12 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sync:set19": "node scripts/sync-set19.mjs --source=public/data/set19-source.json",
+    "check:set19": "node scripts/sync-set19.mjs --source=public/data/set19-source.json"
   },
   "dependencies": {
+    "opencc-js": "^1.4.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
