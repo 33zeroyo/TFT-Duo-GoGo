@@ -178,7 +178,7 @@ function App() {
         <nav>
           {[
             ['board','需求看板'],['heroes','英雄圖鑑'],['items','裝備圖鑑'],
-            ['craft','合成表'],['recommend','陣容推薦'],['rankings','熱門陣容']
+            ['craft','合成表'],['traits','羈絆圖鑑'],['recommend','陣容推薦'],['rankings','熱門陣容']
           ].map(([id,label]) => (
             <button key={id} className={view===id?'active':''} onClick={() => setView(id)}>{label}</button>
           ))}
@@ -209,6 +209,9 @@ function App() {
       )}
       {view==='items' && database && <ItemsPage database={database} equipment={equipment} toggleValue={v => toggleValue(setEquipment,v)} />}
       {view==='craft' && database && <CraftPage database={database} />}
+      {view==='traits' && database && (
+        <TraitsPage database={database} owned={owned} toggleOwned={toggleOwned} setOwnedField={setOwnedField} />
+      )}
       {view==='recommend' && database && (
         <RecommendPage database={database} owned={owned} setOwned={setOwned} setOwnedField={setOwnedField}
           equipment={equipment} setEquipment={setEquipment} augments={augments} setAugments={setAugments}
@@ -351,6 +354,137 @@ function HeroesPage({database,owned,toggleOwned,setOwnedField,setOwned}) {
         </article>)}
       </div>
     </Panel>
+  </main>
+}
+
+function TraitsPage({database,owned,toggleOwned,setOwnedField}) {
+  const [selected,setSelected]=useState([])
+  const [matchMode,setMatchMode]=useState('all')
+  const [cost,setCost]=useState('全部')
+  const [detail,setDetail]=useState(null)
+
+  const unitMap=new Map(database.units.map(unit=>[unit.id,unit]))
+  const sortedTraits=[...database.traits].sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant'))
+
+  function toggleTrait(trait) {
+    setSelected(current=>current.includes(trait.id)
+      ? current.filter(id=>id!==trait.id)
+      : [...current,trait.id])
+  }
+
+  const selectedIds=new Set(selected)
+  const matchingUnits=database.units.filter(unit=>{
+    if (cost!=='全部' && unit.cost!==Number(cost)) return false
+    if (!selectedIds.size) return true
+    const unitTraits=new Set(unit.traitNames||[])
+    const selectedNames=sortedTraits.filter(trait=>selectedIds.has(trait.id)).map(trait=>trait.name)
+    if (matchMode==='all') return selectedNames.every(name=>unitTraits.has(name))
+    return selectedNames.some(name=>unitTraits.has(name))
+  }).sort((a,b)=>a.cost-b.cost||a.name.localeCompare(b.name,'zh-Hant'))
+
+  return <main className="workspace">
+    <div className="page-heading">
+      <div><h1>羈絆圖鑑</h1><p>Set 19 共 {database.traits.length} 個羈絆｜已載入 {matchingUnits.length} 位符合英雄</p></div>
+      <div className="segmented">
+        <button className={matchMode==='all'?'active':''} onClick={()=>setMatchMode('all')}>符合全部羈絆</button>
+        <button className={matchMode==='any'?'active':''} onClick={()=>setMatchMode('any')}>符合任一羈絆</button>
+      </div>
+    </div>
+
+    <Panel title="選擇羈絆" subtitle={selectedIds.size ? `已選取 ${selectedIds.size} 個` : '點擊卡片即可篩選'}>
+      <div className="trait-toolbar">
+        <button className={!selectedIds.size?'trait-card all-traits selected':'trait-card all-traits'} onClick={()=>setSelected([])}>
+          <span className="trait-all-mark">ALL</span>
+          <b>全部羈絆</b>
+          <small>{database.units.length} 英雄</small>
+        </button>
+        <select value={cost} onChange={e=>setCost(e.target.value)} aria-label="依英雄費用篩選">
+          <option value="全部">全部費用</option>
+          {[1,2,3,4,5,7].map(costValue=><option value={costValue} key={costValue}>{costValue} 費</option>)}
+        </select>
+      </div>
+      <div className="trait-grid">
+        {sortedTraits.map(trait=>{
+          const champions=(trait.champions||[]).map(id=>unitMap.get(id)).filter(Boolean)
+          const isSelected=selectedIds.has(trait.id)
+          return <button
+            key={trait.id}
+            className={isSelected?'trait-card selected':'trait-card'}
+            onClick={()=>toggleTrait(trait)}
+            aria-pressed={isSelected}
+          >
+            {trait.icon&&<img src={assetUrl(trait.icon)} alt={trait.name}/>}
+            <span>
+              <b>{trait.name}</b>
+              <small>{trait.type==='origin'?'起源':trait.type==='class'?'職業':'羈絆'}｜{champions.length} 英雄</small>
+            </span>
+            {isSelected&&<strong className="trait-check">✓</strong>}
+          </button>
+        })}
+      </div>
+    </Panel>
+
+    <section className="trait-results">
+      <div className="result-heading">
+        <h2>{selectedIds.size ? '符合條件英雄' : '全部英雄'}</h2>
+        <b>{matchingUnits.length} 位</b>
+      </div>
+      {matchingUnits.length===0?<div className="empty-state">沒有英雄符合目前的羈絆組合</div>:(
+        <div className="trait-unit-grid">
+          {matchingUnits.map(unit=>(
+            <article className={owned[unit.name]?'trait-unit-card owned':'trait-unit-card'} key={unit.id}>
+              <button className="trait-unit-select" onClick={()=>setDetail(unit)}>
+                {unit.icon&&<img src={assetUrl(unit.icon)} alt={unit.name}/>}
+                <span className="unit-cost" style={{background:COST_COLORS[unit.cost]||'#99a9a5'}}>{unit.cost}</span>
+                <div><h3>{unit.name}</h3><small>{unit.role||'定位未標示'}｜{unit.laneLabel||'站位未標示'}</small></div>
+              </button>
+              <div className="unit-tags">
+                {(unit.traitNames||[]).map(name=><span key={name} className={selectedIds.size&&unit.traitNames?.includes(name)&&sortedTraits.find(trait=>trait.name===name&&selectedIds.has(trait.id))?'active-trait':''}>{name}</span>)}
+              </div>
+              {owned[unit.name]?(
+                <div className="owned-controls">
+                  <select value={owned[unit.name].count} onChange={e=>setOwnedField(unit.name,'count',Number(e.target.value))}>
+                    {[1,2,3,4,5,6,7,8,9].map(n=><option value={n} key={n}>數量 {n}</option>)}
+                  </select>
+                  <select value={owned[unit.name].star} onChange={e=>setOwnedField(unit.name,'star',Number(e.target.value))}>
+                    {[1,2,3].map(n=><option value={n} key={n}>{n} 星</option>)}
+                  </select>
+                  <button onClick={()=>toggleOwned(unit)}>移除</button>
+                </div>
+              ):<button className="owned-button" onClick={()=>toggleOwned(unit)}>加入目前擁有英雄</button>}
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
+
+    {detail&&<div className="detail-backdrop" role="dialog" aria-modal="true" onClick={()=>setDetail(null)}>
+      <article className="hero-detail" onClick={e=>e.stopPropagation()}>
+        <button className="detail-close" onClick={()=>setDetail(null)}>×</button>
+        <div className="detail-head">
+          {detail.icon&&<img src={assetUrl(detail.icon)} alt={detail.name}/>}
+          <div>
+            <span className="unit-cost detail-cost" style={{background:COST_COLORS[detail.cost]||'#99a9a5'}}>{detail.cost} 費</span>
+            <h2>{detail.name}</h2>
+            <p>{detail.role||'定位未標示'}｜{detail.laneLabel||'站位未標示'}</p>
+          </div>
+        </div>
+        <div className="unit-tags detail-traits">
+          {(detail.traitNames||[]).map(name=><button key={name} onClick={()=>{setSelected(current=>{
+            const trait=database.traits.find(item=>item.name===name)
+            if (!trait) return current
+            return current.includes(trait.id)?current:[...current,trait.id]
+          });setDetail(null)}}>{name}</button>)}
+        </div>
+        {detail.ability&&<div className="ability detail-ability">
+          <b>{detail.ability.name}</b>
+          <p>{detail.ability.text}</p>
+        </div>}
+        <button className={owned[detail.name]?'detail-own owned':'detail-own'} onClick={()=>toggleOwned(detail)}>
+          {owned[detail.name]?'從目前英雄移除':'加入目前擁有英雄'}
+        </button>
+      </article>
+    </div>}
   </main>
 }
 
