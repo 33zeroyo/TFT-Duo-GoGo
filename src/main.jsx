@@ -15,6 +15,10 @@ function assetUrl(icon) {
   return `/assets/set19/${icon.replace(/^icons\//, '')}`
 }
 
+function itemDisplayName(item) {
+  return item?.id === 'DA_Component_Spatula' ? '金鏟鏟' : item?.name || ''
+}
+
 function byNameMap(units) {
   return new Map(units.map(unit => [unit.name, unit]))
 }
@@ -529,6 +533,10 @@ function CraftPage({database}) {
     const trait=traitById.get(item.trait)
     return item.kind==='emblem' && item.buildsFrom?.length===2 && trait?.type==='class'
   })
+  const originEmblemRecipes=database.items.filter(item=>{
+    const trait=traitById.get(item.trait)
+    return item.kind==='emblem' && item.buildsFrom?.length===2 && trait?.type==='origin'
+  })
   const targetItem=target ? database.items.find(item=>item.id===target) : null
   const normalBases=baseItems.filter(item=>['DA_Component_RecurveBow','DA_Component_TearOfTheGoddess','DA_Component_GiantsBelt','DA_Component_SparringGloves','DA_Component_NeedlesslyLargeRod','DA_Component_BFSword','DA_Component_NegatronCloak','DA_Component_ChainVest'].includes(item.id))
   const normalRecipes=new Map(recipes.map(item=>[item.buildsFrom.slice().sort().join('|'),item]))
@@ -566,10 +574,10 @@ function CraftPage({database}) {
       <Panel title="反向查詢" subtitle="選擇成品裝備查看材料">
         <select className="target-select" value={target} onChange={e=>setTarget(e.target.value)}>
           <option value="">選擇成品裝備</option>
-          {[...recipes,...classEmblemRecipes].map(item=><option value={item.id} key={item.id}>{item.name}</option>)}
+          {[...recipes,...classEmblemRecipes,...originEmblemRecipes].map(item=><option value={item.id} key={item.id}>{item.name}</option>)}
         </select>
         {targetItem&&<div className="reverse-result">
-          {reverse.map(item=><div key={item.id}>{item.icon&&<img src={assetUrl(item.icon)} alt={item.name}/>}<span>{item.name}</span></div>)}
+          {reverse.map(item=><div key={item.id}>{item.icon&&<img src={assetUrl(item.icon)} alt={itemDisplayName(item)}/>}<span>{itemDisplayName(item)}</span></div>)}
           <span className="formula-arrow">→</span>
           <div>{targetItem.icon&&<img src={assetUrl(targetItem.icon)} alt={targetItem.name}/>}<b>{targetItem.name}</b></div>
           <p>{targetItem.text||'效果資料未提供'}</p>
@@ -595,10 +603,24 @@ function CraftPage({database}) {
           const parts=item.buildsFrom.map(id=>itemMap.get(id)).filter(Boolean)
           const trait=traitById.get(item.trait)
           return <button className="recipe-card class-emblem-recipe" key={item.id} onClick={()=>setTarget(item.id)}>
-            <div>{parts.map(part=><img key={part.id} src={assetUrl(part.icon)} alt={part.name} title={part.name}/>)}</div>
+            <div>{parts.map(part=><img key={part.id} src={assetUrl(part.icon)} alt={itemDisplayName(part)} title={itemDisplayName(part)}/>)}</div>
             <span>=</span>
             {item.icon&&<img src={assetUrl(item.icon)} alt={item.name} title={item.name}/>}
             <b>{trait?.name || item.name.replace(/紋章$/,'')} 職業徽章</b>
+          </button>
+        })}
+      </div>
+    </Panel>
+    <Panel title="起源徽章合成公式" subtitle={`Set 19 共 ${originEmblemRecipes.length} 種，可由金鏟鏟搭配一件基礎裝備合成`}>
+      <div className="recipe-grid">
+        {originEmblemRecipes.map(item=>{
+          const parts=item.buildsFrom.map(id=>itemMap.get(id)).filter(Boolean)
+          const trait=traitById.get(item.trait)
+          return <button className="recipe-card" key={item.id} onClick={()=>setTarget(item.id)}>
+            <div>{parts.map(part=><img key={part.id} src={assetUrl(part.icon)} alt={itemDisplayName(part)} title={itemDisplayName(part)}/>)}</div>
+            <span>=</span>
+            {item.icon&&<img src={assetUrl(item.icon)} alt={item.name} title={item.name}/>}
+            <b>{trait?.name || item.name.replace(/紋章$/,'')} 起源徽章</b>
           </button>
         })}
       </div>
