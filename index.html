@@ -9,13 +9,13 @@ try{
   document.documentElement.dataset.theme=t;
 }catch(e){}
 </script>
-<title>TFT 雙人需求板 S19</title>
+<title>TFT 雙人戰術板 S19</title>
 <meta name="description" content="聯盟戰棋 S19 雙人作戰小工具：跟隊友即時同步需要的英雄和裝備、多的零件自動配對、搶牌提醒、浮動小視窗。免下載，用瀏覽器打開就能用。">
 <meta name="theme-color" content="#8b5cf6">
 <!-- 分享連結時的預覽卡片（Discord、臉書、LINE 等） -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="TFT 雙人需求板">
-<meta property="og:title" content="TFT 雙人需求板 S19">
+<meta property="og:site_name" content="TFT 雙人戰術板">
+<meta property="og:title" content="TFT 雙人戰術板 S19">
 <meta property="og:description" content="跟隊友即時同步需求、自動配對多的裝備、搶牌提醒、浮動小視窗疊在遊戲上。免下載，打開就能用。">
 <meta property="og:url" content="https://o917718770.github.io/tft-duo-board/">
 <meta property="og:image" content="https://o917718770.github.io/tft-duo-board/og.png">
@@ -222,6 +222,62 @@ body>.tip-sheet{position:fixed;inset:0;z-index:50;background:rgba(30,20,60,.35);
 .hero .spark{margin-left:auto}
 body{transition:background-color .3s,color .3s}
 
+/* ---------- 陣容推薦中心 ---------- */
+.center-btn{border-radius:999px;padding:6px 14px;font-size:13px;white-space:nowrap}
+.legacy-hidden{display:none!important}
+.recommend-center{max-width:1180px;margin:0 auto}
+.recommend-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:12px}
+.recommend-head h2{margin:0;border:0;padding:0;font-size:22px}
+.recommend-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.source-note{padding:10px 12px;border-radius:12px;background:#fff7dc;border:1px solid #f5d48a;color:#8a5a00;font-size:12px;line-height:1.6;margin-bottom:12px}
+[data-theme="dark"] .source-note{background:#3a2f14;color:#ffd479;border-color:#5c4a1a}
+.recommend-layout{display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:12px}
+.recommend-sidebar{align-self:start}
+.recommend-search{width:100%;margin-bottom:8px}
+.owned-list{display:flex;flex-direction:column;gap:6px;margin-top:8px;max-height:260px;overflow:auto}
+.owned-row{display:grid;grid-template-columns:34px minmax(100px,1fr) auto;align-items:center;gap:6px;padding:6px;border-radius:10px;background:#fff}
+.owned-row select{padding:5px}
+[data-theme="dark"] .owned-row{background:#221e36}
+.recommend-tools{display:flex;flex-wrap:wrap;gap:8px}
+.recommend-tools .grow{flex:1}
+.recommend-mode{display:flex;gap:8px;margin:10px 0}
+.recommend-mode button{flex:1}
+.recommend-mode button.on{background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;border:0}
+.equip-grid,.aug-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}
+.equip-chip,.aug-chip{display:flex;align-items:center;gap:5px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;cursor:pointer}
+.equip-chip.on,.aug-chip.on{background:#f1ecff;border-color:#a78bfa;font-weight:700}
+[data-theme="dark"] .equip-chip,[data-theme="dark"] .aug-chip{background:#26223b}
+[data-theme="dark"] .equip-chip.on,[data-theme="dark"] .aug-chip.on{background:#3b3161;border-color:#7c68c5}
+.comp-grid{display:grid;gap:10px}
+.comp-card{padding:14px;border:1px solid rgba(255,255,255,.9);border-radius:16px;background:var(--card);box-shadow:0 8px 28px rgba(120,90,200,.12)}
+[data-theme="dark"] .comp-card{background:rgba(30,27,48,.82);border-color:#3a3458}
+.comp-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.comp-title{display:flex;align-items:center;gap:8px}
+.comp-title h3{margin:0;font-size:17px}
+.score-badge{white-space:nowrap;border-radius:999px;padding:4px 9px;background:linear-gradient(135deg,var(--pink),var(--purple));color:#fff;font-size:12px;font-weight:700}
+.comp-meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.comp-meta span{font-size:12px;padding:3px 8px;border-radius:999px;background:#f1ecff;color:#5b4b8a}
+[data-theme="dark"] .comp-meta span{background:#2a2542;color:#cfc6f5}
+.comp-section{display:grid;grid-template-columns:90px 1fr;gap:6px;margin-top:7px;font-size:13px}
+.comp-section b{color:var(--muted)}
+.hero-pills{display:flex;flex-wrap:wrap;gap:5px}
+.hero-pill{display:inline-flex;align-items:center;gap:4px;padding:3px 7px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px}
+.hero-pill.owned{background:#e8f8ee;border-color:#86d3a2;color:#23854a}
+.hero-pill.missing{background:#fff1f2;border-color:#fecdd3;color:#be123c}
+[data-theme="dark"] .hero-pill{background:#221e36;border-color:#3a3458}
+[data-theme="dark"] .hero-pill.owned{background:#173326;border-color:#315c40;color:#8fe3a8}
+[data-theme="dark"] .hero-pill.missing{background:#3b1f2a;border-color:#5c2a3a;color:#ffb3c1}
+.comp-actions{display:flex;gap:8px;margin-top:10px}
+.comp-actions button{flex:1}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+.stat-box{text-align:center;padding:7px;border-radius:10px;background:#f8f5ff}
+.stat-box b{display:block;font-size:15px}
+.stat-box span{display:block;font-size:11px;color:var(--muted)}
+[data-theme="dark"] .stat-box{background:#1c1930}
+.recommend-empty{padding:30px;text-align:center;color:var(--muted)}
+.source-links{display:flex;flex-wrap:wrap;gap:8px}
+.source-links a{color:inherit}
+
 /* ---------- 深色模式 ---------- */
 [data-theme="dark"] body{
   color:#ece9ff;
@@ -267,6 +323,14 @@ body{transition:background-color .3s,color .3s}
   .eq{height:24px}
   .eq span{width:4px}
   .hero .fb-btn,.hero .log-btn,.hero .theme-btn{flex:1 1 0;margin:0;padding:7px 6px;font-size:12px;text-align:center}
+  .center-btn{flex:1 1 0;padding:7px 6px;font-size:12px;text-align:center}
+  .recommend-head{align-items:center}
+  .recommend-head h2{font-size:19px}
+  .recommend-layout{grid-template-columns:1fr}
+  .recommend-sidebar{max-height:none}
+  .equip-grid,.aug-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comp-section{grid-template-columns:76px 1fr}
+  .comp-actions{flex-wrap:wrap}
   /* 房間控制：輸入框一整行，按鈕兩個一排 */
   .ctrl{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .ctrl #codeInput{grid-column:1/-1;order:-2;width:100%}
@@ -308,15 +372,17 @@ body{transition:background-color .3s,color .3s}
 <header class="hero">
   <div class="eq"><span></span><span></span><span></span><span></span><span></span></div>
   <div>
-    <h1>TFT 雙人需求板</h1>
-    <p>S19 ・ 一起上分，互相送牌 🎶 <span class="ver" id="verTag"></span></p>
+    <h1>TFT 雙人戰術板</h1>
+    <p>S19 ・ 雙人對局需求與陣容規劃 <span class="ver" id="verTag"></span></p>
   </div>
   <div class="spark">✨</div>
+  <button id="recommendNavBtn" class="center-btn" title="開啟陣容推薦中心">🧭 陣容推薦中心</button>
   <a id="fbBtn" class="fb-btn" target="_blank" rel="noopener" title="遇到問題或有建議？填個表單告訴我">💬 回報問題</a>
   <button id="logBtn" class="log-btn" title="看看這次更新了什麼">📝 更新日誌<span class="dot hidden" id="logDot"></span></button>
   <button id="themeBtn" class="theme-btn">🌙 深色模式</button>
 </header>
 
+<main id="legacyBoard">
 <div class="iab hidden" id="iabBanner">
   <span>📱 看起來你是在 App 內建的瀏覽器（例如 Discord、LINE）裡打開的。這裡存的陣容可能跟平常用的瀏覽器分開，也不能用浮動小視窗。建議改用 Chrome 或 Edge 打開這個網址。</span>
   <button id="iabClose" title="知道了">✕</button>
@@ -393,12 +459,75 @@ body{transition:background-color .3s,color .3s}
 </div>
 
 <footer class="site-foot">
-  <div>TFT 雙人需求板 <button class="ver-link" id="footVer" title="看更新日誌"></button> ・ 粉絲自製工具，非 Riot Games 官方作品</div>
-  <div>TFT 雙人需求板依照 Riot Games「<a href="https://www.riotgames.com/en/legal" target="_blank" rel="noopener">Legal Jibber Jabber</a>」政策製作，並使用 Riot Games 擁有的素材。Riot Games 並未背書或贊助本專案。</div>
-  <div class="en">TFT 雙人需求板 was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</div>
+  <div>TFT 雙人戰術板 <button class="ver-link" id="footVer" title="看更新日誌"></button> ・ 粉絲自製工具，非 Riot Games 官方作品</div>
+  <div>本工具依照 Riot Games「<a href="https://www.riotgames.com/en/legal" target="_blank" rel="noopener">Legal Jibber Jabber</a>」政策製作，並使用 Riot Games 擁有的素材。Riot Games 並未背書或贊助本專案。</div>
+  <div class="en">TFT 雙人戰術板 was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</div>
   <div>遇到 bug 或有建議？<a id="fbLink" target="_blank" rel="noopener">💬 填寫回報表單</a>（會自動帶入版本號和瀏覽器）</div>
   <div>英雄、羈絆與解鎖資料整理自 op.gg、blitz.gg；頭像與裝備圖示來自 blitz.gg、op.gg、CommunityDragon。</div>
 </footer>
+</main>
+
+<main id="recommendCenter" class="recommend-center legacy-hidden">
+  <div class="recommend-head">
+    <div>
+      <h2>🧭 陣容推薦中心</h2>
+      <p id="recommendMeta">載入示範資料中…</p>
+    </div>
+    <button id="backBoardBtn">← 回戰術板</button>
+  </div>
+
+  <div class="source-note">
+    <b>示範資料與資料來源</b><br>
+    目前提供可維護的本地示範陣容庫；此環境無法確認公開即時 API，因此尚未串接即時排名。參考方向：
+    <span class="source-links">
+      <a href="https://op.gg/zh-tw/tft/meta-trends/comps" target="_blank" rel="noopener">OP.GG TFT Meta Trends</a>
+      <a href="https://lol.qq.com/tft/#/index" target="_blank" rel="noopener">騰訊雲頂之弈官方資料站</a>
+    </span>
+  </div>
+
+  <div class="recommend-layout">
+    <aside class="panel recommend-sidebar">
+      <h2>🔍 目前持有</h2>
+      <input id="ownedSearch" class="recommend-search" placeholder="搜尋英雄或羈絆">
+      <div class="grid" id="ownedPicker"></div>
+      <h3>已選英雄</h3>
+      <div class="owned-list" id="ownedList"></div>
+
+      <h3>目前擁有的裝備</h3>
+      <div class="equip-grid" id="ownedEquip"></div>
+
+      <h3>強化符文</h3>
+      <div class="aug-grid" id="ownedAugments"></div>
+
+      <h3>資料匯入</h3>
+      <div class="recommend-tools">
+        <button id="exportRecData">匯出陣容庫</button>
+        <label class="fb-btn" for="importRecData">匯入陣容庫</label>
+        <input id="importRecData" type="file" accept=".json,application/json" class="hidden">
+      </div>
+      <div class="preset-hint">匯入格式可包含 <code>season</code>、<code>patch</code>、<code>comps</code>；示範資料會明確標示。</div>
+    </aside>
+
+    <section>
+      <div class="recommend-mode">
+        <button id="modeOwned" class="on">依照目前英雄推薦</button>
+        <button id="modeAll">瀏覽全部熱門陣容</button>
+      </div>
+      <button id="startRecommend" class="primary" style="width:100%;margin-bottom:10px">▶ 開始推薦</button>
+      <div class="recommend-tools" style="margin-bottom:10px">
+        <select id="recommendSort" class="grow" aria-label="排序方式">
+          <option value="overall">綜合推薦度最高</option>
+          <option value="hero">最符合目前英雄</option>
+          <option value="equip">裝備適配度最高</option>
+          <option value="augment">增幅裝置適配度最高</option>
+        </select>
+        <button id="clearOwned">清除持有資料</button>
+        <button id="favoritesFilter">★ 收藏</button>
+      </div>
+      <div class="comp-grid" id="recommendResults"></div>
+    </section>
+  </div>
+</main>
 
 <div class="tip-sheet hidden" id="tipSheet"><div class="tip-card" id="tipCard"></div></div>
 
@@ -409,7 +538,7 @@ body{transition:background-color .3s,color .3s}
 
 <!-- 浮動小視窗的內容（平常隱藏） -->
 <div id="mini" class="mini hidden">
-  <div class="mini-bar"><span class="sum" id="miniSum">🎶 TFT 需求板</span><button id="miniFold" title="把小視窗縮成一條，不擋遊戲">➖ 收起</button></div>
+  <div class="mini-bar"><span class="sum" id="miniSum">🎶 TFT 雙人戰術板</span><button id="miniFold" title="把小視窗縮成一條，不擋遊戲">➖ 收起</button></div>
   <div class="mini-status" id="miniStatus">尚未連線</div>
   <div id="miniConflict" class="conflict hidden"></div>
   <div id="miniVerWarn" class="conflict verwarn hidden"></div>
@@ -433,12 +562,17 @@ body{transition:background-color .3s,color .3s}
 
 <script>
 // 版本號：改了程式就把這裡改大一點，跟隊友版本不同時會跳出提醒
-const APP_VERSION='1.4.0';
+const APP_VERSION='1.5.0';
 // 回報表單（Google 表單），網址後面會自動帶入版本號和瀏覽器
 const FEEDBACK_URL='https://docs.google.com/forms/d/e/1FAIpQLSfHPAUzWiya6KEZg47gA01T_soYQopz5ACbZ2_17qEzmp_bNA/viewform?usp=pp_url';
 const FB_VER='entry.931417662',FB_UA='entry.39233370';
 // 更新日誌：每次改版在最上面加一筆（版本號要跟 APP_VERSION 一樣），最新的放最前面
 const CHANGELOG=[
+  {v:'1.5.0',date:'2026-12-17',
+   added:['新增陣容推薦中心：英雄搜尋、費用分類、星級與數量設定、裝備及增幅裝置選擇',
+          '新增英雄適配、裝備適配、增幅適配與綜合推薦排序',
+          '新增示範陣容匯入匯出、收藏及分享缺少英雄到雙人需求板'],
+   changed:['示範資料不再提供未核對的勝率、平均名次與前四率']},
   {v:'1.4.0',date:'2026-12-08',
    added:['浮動小視窗新增「➖ 收起／➕ 展開」：收起後只留一條，不擋遊戲畫面，按一下就恢復',
           '小視窗最上面會顯示隊友需要幾項、有沒有搶牌、有沒有零件可以拿；收起時隊友加新需求會閃一下提醒'],
@@ -1333,7 +1467,7 @@ $('pipBtn').onclick=async()=>{
     pipWin=await documentPictureInPicture.requestWindow({width:300,height:700});
   }catch(e){alert('無法開啟小視窗：'+e.message);return}
   document.querySelectorAll('style').forEach(s=>pipWin.document.head.appendChild(s.cloneNode(true)));
-  pipWin.document.title='TFT 需求板';
+  pipWin.document.title='TFT 雙人戰術板';
   pipWin.document.documentElement.dataset.theme=document.documentElement.dataset.theme;
   pipWin.document.body.style.padding='8px';
   setFold(false);
@@ -1565,6 +1699,313 @@ M.preset.onchange=()=>{
   if(M.preset.value!==''&&p)applyPreset(p);
   M.preset.value='';
 };
+
+/* ---------- 陣容推薦中心 ---------- */
+const recommendState={
+  mode:'owned',
+  owned:new Map(),
+  equip:new Set(),
+  augments:new Set(),
+  favorites:new Set(),
+  favoritesOnly:false,
+  comps:[]
+};
+try{
+  const saved=JSON.parse(localStorage.getItem('tftRecommendOwned')||'null');
+  if(saved&&Array.isArray(saved.owned))saved.owned.forEach(x=>recommendState.owned.set(x.name,{count:x.count||1,stars:x.stars||1}));
+  if(saved&&Array.isArray(saved.equip))recommendState.equip=new Set(saved.equip);
+  if(saved&&Array.isArray(saved.augments))recommendState.augments=new Set(saved.augments);
+  const fav=JSON.parse(localStorage.getItem('tftRecommendFavorites')||'[]');
+  if(Array.isArray(fav))recommendState.favorites=new Set(fav);
+}catch(e){}
+
+function saveRecommendState(){
+  try{
+    localStorage.setItem('tftRecommendOwned',JSON.stringify({
+      owned:Array.from(recommendState.owned.entries()).map(([name,v])=>({name,count:v.count,stars:v.stars})),
+      equip:Array.from(recommendState.equip),
+      augments:Array.from(recommendState.augments)
+    }));
+  }catch(e){}
+}
+
+function allRosterMatches(){
+  const q=$('ownedSearch').value.trim().toLowerCase();
+  const out=[];
+  Object.keys(ROSTER).forEach(c=>ROSTER[c].forEach(m=>{
+    if(!q||m.name.toLowerCase().includes(q)||m.traits.some(t=>t.toLowerCase().includes(q)))out.push(m);
+  }));
+  return out;
+}
+
+function renderOwnedPicker(){
+  const box=$('ownedPicker');box.innerHTML='';
+  const list=allRosterMatches();
+  if(!list.length){
+    const e=document.createElement('div');e.className='empty';e.textContent='找不到符合的英雄';box.appendChild(e);
+    return;
+  }
+  [1,2,3,4,5,7].forEach(cost=>{
+    const group=list.filter(m=>m.cost===cost);
+    if(!group.length)return;
+    const h=document.createElement('h3');h.textContent=cost+' 費';h.style.color=COLOR[cost];box.appendChild(h);
+    const grid=document.createElement('div');grid.className='grid';
+    group.forEach(m=>{
+      const b=document.createElement('button');
+      b.className='tile small'+(recommendState.owned.has(m.name)?' owned':'');
+      b.style.borderColor=COLOR[m.cost];
+      b.appendChild(avatar(m.key,m.name,30,COLOR[m.cost]));
+      b.appendChild(document.createTextNode(m.name));
+      b.title=recommendState.owned.has(m.name)?'再次點選以取消':'加入目前英雄';
+      b.onclick=()=>{
+        if(recommendState.owned.has(m.name)){
+          recommendState.owned.delete(m.name);
+        }else{
+          recommendState.owned.set(m.name,{count:1,stars:1});
+        }
+        saveRecommendState();renderOwnedPicker();renderOwned();renderRecommendations();
+      };
+      grid.appendChild(b);
+    });
+    box.appendChild(grid);
+  });
+}
+
+function renderOwned(){
+  const box=$('ownedList');box.innerHTML='';
+  if(!recommendState.owned.size){
+    const e=document.createElement('div');e.className='empty';e.textContent='點選上面的英雄，設定星級與數量';box.appendChild(e);
+  }
+  recommendState.owned.forEach((value,name)=>{
+    const m=BYNAME[name];if(!m)return;
+    const row=document.createElement('div');row.className='owned-row';
+    row.appendChild(avatar(m.key,m.name,28,COLOR[m.cost]));
+    const nm=document.createElement('span');nm.textContent=name;row.appendChild(nm);
+    const controls=document.createElement('div');
+    controls.className='row';
+    const stars=document.createElement('select');stars.title='星級';
+    [1,2,3].forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s+'★';if(value.stars===s)o.selected=true;stars.appendChild(o)});
+    const count=document.createElement('select');count.title='數量';
+    for(let i=1;i<=9;i++){const o=document.createElement('option');o.value=i;o.textContent='×'+i;if(value.count===i)o.selected=true;count.appendChild(o)}
+    stars.onchange=()=>{value.stars=+stars.value;saveRecommendState();renderRecommendations()};
+    count.onchange=()=>{value.count=+count.value;saveRecommendState();renderRecommendations()};
+    controls.appendChild(stars);controls.appendChild(count);
+    const remove=document.createElement('button');remove.className='sm';remove.textContent='✕';
+    remove.onclick=()=>{recommendState.owned.delete(name);saveRecommendState();renderOwned();renderRecommendations()};
+    controls.appendChild(remove);row.appendChild(controls);box.appendChild(row);
+  });
+}
+
+function renderChips(){
+  const equipBox=$('ownedEquip');equipBox.innerHTML='';
+  ITEMS.forEach(([name])=>{
+    const b=document.createElement('button');b.type='button';
+    b.className='equip-chip'+(recommendState.equip.has(name)?' on':'');
+    b.textContent='🧩 '+name;
+    b.onclick=()=>{recommendState.equip.has(name)?recommendState.equip.delete(name):recommendState.equip.add(name);saveRecommendState();renderChips();renderRecommendations()};
+    equipBox.appendChild(b);
+  });
+
+  const augList=['經濟魔法','戰鬥符文','前排加固','後排火力','羈絆增幅','高費加速'];
+  const augBox=$('ownedAugments');augBox.innerHTML='';
+  augList.forEach(name=>{
+    const b=document.createElement('button');b.type='button';
+    b.className='aug-chip'+(recommendState.augments.has(name)?' on':'');
+    b.textContent='✦ '+name;
+    b.onclick=()=>{recommendState.augments.has(name)?recommendState.augments.delete(name):recommendState.augments.add(name);saveRecommendState();renderChips();renderRecommendations()};
+    augBox.appendChild(b);
+  });
+}
+
+function difficultyRank(level){
+  if(level.includes('高'))return 3;
+  if(level.includes('中'))return 2;
+  return 1;
+}
+
+function recommendScore(comp){
+  const required=comp.required||[];
+  let ownedCount=0,starScore=0,traitScore=0,missingScore=0;
+  required.forEach(name=>{
+    const v=recommendState.owned.get(name);
+    if(v){ownedCount++;starScore+=v.stars===3?6:v.stars===2?4:2}
+  });
+  const ownedTraits=new Set();
+  recommendState.owned.forEach((v,name)=>{const m=BYNAME[name];if(m)m.traits.forEach(t=>ownedTraits.add(t))});
+  (comp.traits||[]).forEach(t=>{if(ownedTraits.has(t))traitScore+=8});
+  let heroScore=0;
+  if(required.length)heroScore=Math.round((ownedCount/required.length)*60+starScore);
+
+  const allCoreItems=Object.values(comp.items||{}).flat();
+  let equipScore=0;allCoreItems.forEach(name=>{if(recommendState.equip.has(name))equipScore+=4});
+  const equipCoverage=allCoreItems.length?equipScore/(allCoreItems.length*4):0;
+  equipScore=Math.round(equipCoverage*100);
+
+  let augmentScore=0;
+  (comp.augments||[]).forEach(name=>{
+    if(recommendState.augments.has(name))augmentScore+=20;
+  });
+  (comp.traits||[]).forEach(t=>{
+    if(recommendState.augments.has('羈絆增幅')&&ownedTraits.has(t))augmentScore+=12;
+  });
+  augmentScore=Math.min(100,augmentScore);
+
+  (comp.traits||[]).forEach(t=>{
+    if(recommendState.augments.has('羈絆增幅')&&ownedTraits.has(t))missingScore+=3;
+  });
+  const coverage=required.length?ownedCount/required.length:0;
+  const overall=Math.max(0,Math.min(100,Math.round(heroScore*0.45+equipScore*0.30+augmentScore*0.25+traitScore-missingScore)));
+  return {hero:Math.max(0,Math.min(100,heroScore+traitScore)),equip:equipScore,augment:augmentScore,overall};
+}
+
+function renderRecommendations(){
+  const box=$('recommendResults');box.innerHTML='';
+  if(!recommendState.comps.length){
+    box.innerHTML='<div class="recommend-empty">陣容資料載入中或匯入失敗。</div>';return;
+  }
+  let comps=recommendState.comps.map(comp=>({...comp,_scores:recommendScore(comp)}));
+  if(recommendState.mode==='owned'&&recommendState.owned.size){
+    comps=comps.filter(c=>c._scores.overall>20);
+  }
+  if(recommendState.favoritesOnly)comps=comps.filter(c=>recommendState.favorites.has(c.id));
+  const sort=$('recommendSort').value;
+  comps.sort((a,b)=>{
+    if(sort==='hero')return b._scores.hero-a._scores.hero;
+    if(sort==='equip')return b._scores.equip-a._scores.equip;
+    if(sort==='augment')return b._scores.augment-a._scores.augment;
+    return b._scores.overall-a._scores.overall;
+  });
+  if(!comps.length){
+    box.innerHTML='<div class="recommend-empty">目前沒有符合條件的陣容。可切換到「瀏覽全部熱門陣容」。</div>';return;
+  }
+  comps.forEach(comp=>{
+    const card=document.createElement('article');card.className='comp-card';
+    const top=document.createElement('div');top.className='comp-top';
+    const title=document.createElement('div');title.className='comp-title';
+    const h=document.createElement('h3');h.textContent=comp.name;title.appendChild(h);
+    const fav=document.createElement('button');fav.textContent=recommendState.favorites.has(comp.id)?'★ 已收藏':'☆ 收藏';
+    fav.onclick=()=>{
+      recommendState.favorites.has(comp.id)?recommendState.favorites.delete(comp.id):recommendState.favorites.add(comp.id);
+      try{localStorage.setItem('tftRecommendFavorites',JSON.stringify(Array.from(recommendState.favorites)))}catch(e){}
+      renderRecommendations();
+    };
+    title.appendChild(fav);top.appendChild(title);
+    const score=document.createElement('span');score.className='score-badge';score.textContent='綜合推薦 '+comp._scores.overall+' 分';
+    top.appendChild(score);card.appendChild(top);
+
+    const meta=document.createElement('div');meta.className='comp-meta';
+    comp.traits.forEach(t=>{const s=document.createElement('span');s.textContent=t;meta.appendChild(s)});
+    const diff=document.createElement('span');diff.textContent='難度：'+comp.difficulty;meta.appendChild(diff);
+    card.appendChild(meta);
+
+    function section(label,nodes){
+      const row=document.createElement('div');row.className='comp-section';
+      const b=document.createElement('b');b.textContent=label;row.appendChild(b);
+      const pills=document.createElement('div');pills.className='hero-pills';nodes.forEach(n=>pills.appendChild(n));row.appendChild(pills);
+      card.appendChild(row);
+    }
+    const heroPill=(name,status)=>{
+      const s=document.createElement('span');s.className='hero-pill'+(status?' '+status:'');s.textContent=name;
+      return s;
+    };
+    section('核心英雄',comp.core.map(n=>heroPill(n,recommendState.owned.has(n)?'owned':recommendState.owned.size?'missing':'')));
+    section('所需英雄',comp.required.map(n=>heroPill(n,recommendState.owned.has(n)?'owned':'missing')));
+    section('核心輸出',[heroPill(comp.coreCarry||comp.core.join('、'),'')]);
+    section('主要坦克',[heroPill(comp.mainTank||'未標示','')]);
+    section('已持有',comp.required.filter(n=>recommendState.owned.has(n)).map(n=>heroPill(n,'owned')).length?comp.required.filter(n=>recommendState.owned.has(n)).map(n=>heroPill(n,'owned')):[heroPill('尚未登記','')]);
+    section('缺少英雄',comp.required.filter(n=>!recommendState.owned.has(n)).map(n=>heroPill(n,'missing')).length?comp.required.filter(n=>!recommendState.owned.has(n)).map(n=>heroPill(n,'missing')):[heroPill('目前齊全','owned')]);
+    section('核心裝備',Object.entries(comp.items).map(([hero,names])=>heroPill(hero+'：'+names.join('、'),'')));
+    section('推薦增幅',(comp.augments||[]).map(n=>heroPill(n,recommendState.augments.has(n)?'owned':'')));
+    section('羈絆組成',(comp.traits||[]).map(n=>heroPill(n,'')));
+    section('建議站位',[heroPill(comp.position,'')]);
+    section('推薦等級',[heroPill(comp.level,'')]);
+
+    const stats=document.createElement('div');stats.className='stats-grid';
+    [['英雄適配',comp._scores.hero+' 分'],['裝備適配',comp._scores.equip+' 分'],['增幅適配',comp._scores.augment+' 分']].forEach(([label,value])=>{
+      const b=document.createElement('div');b.className='stat-box';b.innerHTML='<b></b><span></span>';b.querySelector('b').textContent=value;b.querySelector('span').textContent=label;stats.appendChild(b);
+    });
+    card.appendChild(stats);
+    const credibility=document.createElement('div');credibility.className='source-note';
+    credibility.style.margin='8px 0 0';
+    const credibleStats=[comp.avgPlace,comp.winRate,comp.top4Rate].every(v=>typeof v==='number');
+    credibility.textContent=credibleStats
+      ?`平均名次 ${comp.avgPlace.toFixed(2)}｜勝率 ${comp.winRate.toFixed(1)}%｜前四率 ${comp.top4Rate.toFixed(1)}%（需標示來源與時間）`
+      :'陣容數據：示範資料未提供可信統計；平均名次、勝率及前四率待核對公開資料來源後顯示。';
+    card.appendChild(credibility);
+
+    const actions=document.createElement('div');actions.className='comp-actions';
+    const share=document.createElement('button');share.className='primary';share.textContent='↗ 分享缺少英雄給隊友';
+    share.onclick=()=>{
+      let added=0;
+      comp.required.filter(n=>!recommendState.owned.has(n)).forEach(name=>{
+        const m=BYNAME[name];if(m&&addNeed(m.name,'champ',m.cost,m.key,{bulk:true,silent:true}))added++;
+      });
+      sync();render();
+      note(added?'已加入 '+added+' 隻缺少英雄；連線時會同步給隊友':'缺少英雄已在需求板上');
+    };
+    const back=document.createElement('button');back.textContent='★ 收藏此陣容';
+    back.onclick=()=>{recommendState.favorites.add(comp.id);try{localStorage.setItem('tftRecommendFavorites',JSON.stringify(Array.from(recommendState.favorites)))}catch(e){}renderRecommendations()};
+    actions.appendChild(share);actions.appendChild(back);card.appendChild(actions);
+    box.appendChild(card);
+  });
+}
+
+async function loadRecommendData(){
+  try{
+    const response=await fetch('./data/comps.demo.json',{cache:'no-store'});
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    const db=await response.json();
+    recommendState.comps=Array.isArray(db.comps)?db.comps:[];
+    $('recommendMeta').textContent=(db.isDemo?'示範資料｜':'')+db.season+'｜'+db.patch+'｜最後更新：'+db.lastUpdated;
+  }catch(e){
+    recommendState.comps=[];$('recommendMeta').textContent='示範資料載入失敗；可使用匯入陣容庫';
+  }
+  renderRecommendations();
+}
+
+function showRecommendPage(show){
+  $('legacyBoard').classList.toggle('legacy-hidden',show);
+  $('recommendCenter').classList.toggle('legacy-hidden',!show);
+  if(show){location.hash='recommend-center';renderOwnedPicker();renderOwned();renderChips();renderRecommendations()}
+  else{try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
+}
+$('recommendNavBtn').onclick=()=>showRecommendPage(true);
+$('backBoardBtn').onclick=()=>showRecommendPage(false);
+$('ownedSearch').oninput=renderOwnedPicker;
+$('recommendSort').onchange=renderRecommendations;
+$('clearOwned').onclick=()=>{recommendState.owned.clear();recommendState.equip.clear();recommendState.augments.clear();saveRecommendState();renderOwned();renderChips();renderRecommendations()};
+$('favoritesFilter').onclick=()=>{recommendState.favoritesOnly=!recommendState.favoritesOnly;$('favoritesFilter').classList.toggle('on',recommendState.favoritesOnly);renderRecommendations()};
+$('modeOwned').onclick=()=>{recommendState.mode='owned';$('modeOwned').classList.add('on');$('modeAll').classList.remove('on');renderRecommendations()};
+$('modeAll').onclick=()=>{recommendState.mode='all';$('modeAll').classList.add('on');$('modeOwned').classList.remove('on');renderRecommendations()};
+$('startRecommend').onclick=()=>{
+  recommendState.mode='owned';
+  $('modeOwned').classList.add('on');$('modeAll').classList.remove('on');
+  renderRecommendations();
+  const count=recommendState.owned.size;
+  note(count?'已依 '+count+' 隻英雄、裝備與增幅裝置分析陣容':'尚未選英雄，已以瀏覽模式顯示示範陣容');
+};
+$('exportRecData').onclick=async()=>{
+  const db={isDemo:true,season:'Set 19',patch:'匯出的示範陣容庫',lastUpdated:new Date().toISOString().slice(0,10),source:'本地匯出',comps:recommendState.comps};
+  await copyText(JSON.stringify(db,null,2));
+  note('已複製陣容庫 JSON');
+};
+$('importRecData').onchange=async e=>{
+  const file=e.target.files&&e.target.files[0];if(!file)return;
+  try{
+    const db=JSON.parse(await file.text());
+    if(!Array.isArray(db.comps)||!db.comps.length)throw new Error('格式無效');
+    recommendState.comps=db.comps;
+    $('recommendMeta').textContent=(db.isDemo?'示範資料｜':'匯入資料｜')+(db.season||'未標示賽季')+'｜'+(db.patch||'未標示版本')+'｜最後更新：'+(db.lastUpdated||'未標示');
+    renderRecommendations();note('已匯入 '+db.comps.length+' 組陣容');
+  }catch(err){note('陣容庫 JSON 格式無效')};
+  e.target.value='';
+};
+loadRecommendData();
+window.addEventListener('hashchange',()=>{
+  if(location.hash==='#recommend-center')showRecommendPage(true);
+  else showRecommendPage(false);
+});
+if(location.hash==='#recommend-center')showRecommendPage(true);
 
 /* ---------- 啟動：還原上次的需求與房間 ---------- */
 let inviteCode=(new URLSearchParams(location.search).get('room')||'').replace(/\s+/g,'').toUpperCase();
