@@ -8,6 +8,7 @@
 - 圖示：已快取於 `public/assets/set19`
 - 目標遊戲版本：Patch 19.2
 - 快取時間：見來源 JSON 的 `meta.fetched`
+- 台版名稱：由 `public/data/zh-tw-names.json` 覆寫英雄與羈絆名稱
 
 ## 完整性基準
 

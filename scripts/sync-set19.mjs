@@ -9,6 +9,8 @@ const sourcePath = sourceArg
   ? sourceArg.slice('--source='.length)
   : path.join(projectRoot, 'public/data/set19-source.json')
 
+const taiwanNamesPath = path.join(projectRoot, 'public/data/zh-tw-names.json')
+
 async function main() {
   let raw
   try {
@@ -32,6 +34,22 @@ async function main() {
   }
 
   const converted = convertObject(source)
+  const taiwanNames = JSON.parse(await fs.readFile(taiwanNamesPath, 'utf8'))
+  const heroNames = taiwanNames.heroes || {}
+  const traitNames = taiwanNames.traits || {}
+  const traitIdNames = taiwanNames.traitIds || {}
+
+  for (const unit of converted.units) {
+    if (heroNames[unit.nameEn]) unit.name = heroNames[unit.nameEn]
+    if (Array.isArray(unit.traits)) {
+      unit.traitNames = unit.traits.map(id => traitIdNames[id] || traitNames[unit.traitNames?.find(() => true)] || id)
+    } else if (Array.isArray(unit.traitNames)) {
+      unit.traitNames = unit.traitNames.map(name => traitNames[name] || name)
+    }
+  }
+  for (const trait of converted.traits) {
+    trait.name = traitIdNames[trait.id] || traitNames[trait.name] || trait.name
+  }
   converted.meta = {
     ...converted.meta,
     locale:'zh_tw',

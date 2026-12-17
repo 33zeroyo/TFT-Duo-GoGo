@@ -139,7 +139,7 @@
     },
     {
       "id": "DA_Zoe19",
-      "name": "佐伊",
+      "name": "柔依",
       "nameEn": "Zoe",
       "display": "佐伊",
       "cost": 1,
@@ -173,15 +173,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Zoe19.webp",
       "traitNames": [
-        "海之歌",
-        "法師"
+        "海灘流行樂",
+        "奧術大師"
       ],
       "unlock": null,
       "keywords": "佐伊 佐伊 zoe 魔法術師 後排 海之歌 法師"
     },
     {
       "id": "DA_Kennen19",
-      "name": "凱南",
+      "name": "凱能",
       "nameEn": "Kennen",
       "display": "凱南",
       "cost": 1,
@@ -215,15 +215,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Kennen19.webp",
       "traitNames": [
-        "真實傷害",
-        "護衛"
+        "True Damage",
+        "保鑣"
       ],
       "unlock": null,
       "keywords": "凱南 凱南 kennen 魔法坦克 前排 真實傷害 護衛"
     },
     {
       "id": "DA_Kayn19",
-      "name": "凱隱",
+      "name": "慨影",
       "nameEn": "Kayn",
       "display": "凱隱",
       "cost": 1,
@@ -257,15 +257,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Kayn19.webp",
       "traitNames": [
-        "心之鋼",
-        "舞者"
+        "心鋼之聲",
+        "殺戮者"
       ],
       "unlock": null,
       "keywords": "凱隱 凱隱 kayn 物理戰士 前排 心之鋼 舞者"
     },
     {
       "id": "DA_Katarina19",
-      "name": "卡特琳娜",
+      "name": "卡特蓮娜",
       "nameEn": "Katarina",
       "display": "卡特琳娜",
       "cost": 1,
@@ -300,14 +300,14 @@
       "icon": "icons/units/DA_Katarina19.webp",
       "traitNames": [
         "古典樂",
-        "舞者"
+        "殺戮者"
       ],
       "unlock": null,
       "keywords": "卡特琳娜 卡特琳娜 katarina 魔法戰士 前排 古典樂 舞者"
     },
     {
       "id": "DA_Kobuko19",
-      "name": "可酷伯",
+      "name": "柯布柯",
       "nameEn": "Kobuko",
       "display": "可酷伯",
       "cost": 1,
@@ -341,7 +341,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Kobuko19.webp",
       "traitNames": [
-        "高能流行",
+        "超流行",
         "主唱"
       ],
       "unlock": {
@@ -359,7 +359,7 @@
     },
     {
       "id": "DA_Ziggs19",
-      "name": "吉格斯",
+      "name": "希格斯",
       "nameEn": "Ziggs",
       "display": "吉格斯",
       "cost": 1,
@@ -394,16 +394,16 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Ziggs19.webp",
       "traitNames": [
-        "高能流行",
-        "法師",
-        "迅擊鼓手"
+        "超流行",
+        "奧術大師",
+        "迅捷先鋒"
       ],
       "unlock": null,
       "keywords": "吉格斯 吉格斯 ziggs 魔法射手 後排 高能流行 法師 迅擊鼓手"
     },
     {
       "id": "DA_Taric19",
-      "name": "塔裡克",
+      "name": "塔里克",
       "nameEn": "Taric",
       "display": "塔裡克",
       "cost": 1,
@@ -437,15 +437,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Taric19.webp",
       "traitNames": [
-        "海之歌",
-        "主宰"
+        "海灘流行樂",
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "塔裡克 塔裡克 taric 魔法坦克 前排 海之歌 主宰"
     },
     {
       "id": "DA_Olaf19",
-      "name": "奧拉夫",
+      "name": "歐拉夫",
       "nameEn": "Olaf",
       "display": "奧拉夫",
       "cost": 1,
@@ -481,15 +481,15 @@
       "icon": "icons/units/DA_Olaf19.webp",
       "traitNames": [
         "五殺樂隊",
-        "搖滾惡魔",
-        "主宰"
+        "搖滾樂",
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "奧拉夫 奧拉夫 olaf 物理坦克 前排 五殺樂隊 搖滾惡魔 主宰"
     },
     {
       "id": "DA_Neeko19",
-      "name": "妮蔻",
+      "name": "妮可",
       "nameEn": "Neeko",
       "display": "妮蔻",
       "cost": 1,
@@ -525,15 +525,15 @@
       "icon": "icons/units/DA_Neeko19.webp",
       "traitNames": [
         "K/DA",
-        "安可",
-        "天才"
+        "要不要來首安可曲",
+        "不世之才"
       ],
       "unlock": null,
       "keywords": "妮蔻 妮蔻 neeko 魔法術師 後排 k/da 安可 天才"
     },
     {
       "id": "DA_Sett19",
-      "name": "瑟提",
+      "name": "賽特",
       "nameEn": "Sett",
       "display": "瑟提",
       "cost": 1,
@@ -567,7 +567,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Sett19.webp",
       "traitNames": [
-        "心之鋼",
+        "心鋼之聲",
         "主唱"
       ],
       "unlock": null,
@@ -575,7 +575,7 @@
     },
     {
       "id": "DA_Gnar19",
-      "name": "納爾",
+      "name": "吶兒",
       "nameEn": "Gnar",
       "display": "納爾",
       "cost": 1,
@@ -610,14 +610,14 @@
       "icon": "icons/units/DA_Gnar19.webp",
       "traitNames": [
         "五殺樂隊",
-        "花式射手"
+        "炫技射手"
       ],
       "unlock": null,
       "keywords": "納爾 納爾 gnar 混傷專家 後排 五殺樂隊 花式射手"
     },
     {
       "id": "DA_Yunara19",
-      "name": "芸阿娜",
+      "name": "尤娜拉",
       "nameEn": "Yunara",
       "display": "芸阿娜",
       "cost": 1,
@@ -652,14 +652,14 @@
       "icon": "icons/units/DA_Yunara19.webp",
       "traitNames": [
         "離子火花",
-        "迅擊鼓手"
+        "迅捷先鋒"
       ],
       "unlock": null,
       "keywords": "芸阿娜 芸阿娜 yunara 物理射手 後排 離子火花 迅擊鼓手"
     },
     {
       "id": "DA_Lillia19",
-      "name": "莉莉婭",
+      "name": "莉莉亞",
       "nameEn": "Lillia",
       "display": "莉莉婭",
       "cost": 1,
@@ -694,14 +694,14 @@
       "icon": "icons/units/DA_Lillia19.webp",
       "traitNames": [
         "K/DA",
-        "護衛"
+        "保鑣"
       ],
       "unlock": null,
       "keywords": "莉莉婭 莉莉婭 lillia 魔法坦克 前排 k/da 護衛"
     },
     {
       "id": "DA_Varus19",
-      "name": "韋魯斯",
+      "name": "法洛士",
       "nameEn": "Varus",
       "display": "韋魯斯",
       "cost": 1,
@@ -735,8 +735,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Varus19.webp",
       "traitNames": [
-        "搖滾惡魔",
-        "安可"
+        "搖滾樂",
+        "要不要來首安可曲"
       ],
       "unlock": null,
       "keywords": "韋魯斯 韋魯斯 varus 物理術師 後排 搖滾惡魔 安可"
@@ -777,15 +777,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Ezreal19.webp",
       "traitNames": [
-        "心之鋼",
-        "安可"
+        "心鋼之聲",
+        "要不要來首安可曲"
       ],
       "unlock": null,
       "keywords": "伊澤瑞爾 伊澤瑞爾 ezreal 物理術師 後排 心之鋼 安可"
     },
     {
       "id": "DA_Illaoi19",
-      "name": "俄洛伊",
+      "name": "伊羅旖",
       "nameEn": "Illaoi",
       "display": "俄洛伊",
       "cost": 2,
@@ -819,7 +819,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Illaoi19.webp",
       "traitNames": [
-        "大觸打擊樂",
+        "IllBeats",
         "主唱"
       ],
       "unlock": null,
@@ -827,7 +827,7 @@
     },
     {
       "id": "DA_Nasus19",
-      "name": "內瑟斯",
+      "name": "納瑟斯",
       "nameEn": "Nasus",
       "display": "內瑟斯",
       "cost": 2,
@@ -862,14 +862,14 @@
       "icon": "icons/units/DA_Nasus19.webp",
       "traitNames": [
         "古典樂",
-        "護衛"
+        "保鑣"
       ],
       "unlock": null,
       "keywords": "內瑟斯 內瑟斯 nasus 魔法坦克 前排 古典樂 護衛"
     },
     {
       "id": "DA_Karthus19",
-      "name": "卡爾薩斯",
+      "name": "卡爾瑟斯",
       "nameEn": "Karthus",
       "display": "卡爾薩斯",
       "cost": 2,
@@ -904,14 +904,14 @@
       "icon": "icons/units/DA_Karthus19.webp",
       "traitNames": [
         "五殺樂隊",
-        "法師"
+        "奧術大師"
       ],
       "unlock": null,
       "keywords": "卡爾薩斯 卡爾薩斯 karthus 魔法術師 後排 五殺樂隊 法師"
     },
     {
       "id": "DA_Camille19",
-      "name": "卡蜜爾",
+      "name": "卡蜜兒",
       "nameEn": "Camille",
       "display": "卡蜜爾",
       "cost": 2,
@@ -945,15 +945,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Camille19.webp",
       "traitNames": [
-        "搖滾惡魔",
-        "舞者"
+        "搖滾樂",
+        "殺戮者"
       ],
       "unlock": null,
       "keywords": "卡蜜爾 卡蜜爾 camille 物理戰士 前排 搖滾惡魔 舞者"
     },
     {
       "id": "DA_Lucian19",
-      "name": "盧錫安",
+      "name": "路西恩",
       "nameEn": "Lucian",
       "display": "盧錫安",
       "cost": 2,
@@ -989,15 +989,15 @@
       "icon": "icons/units/DA_Lucian19.webp",
       "traitNames": [
         "爵士樂",
-        "音樂製作人",
-        "安可"
+        "金曲製造機",
+        "要不要來首安可曲"
       ],
       "unlock": null,
       "keywords": "盧錫安 盧錫安 lucian 物理術師 後排 爵士樂 音樂製作人 安可"
     },
     {
       "id": "DA_Gragas19",
-      "name": "古拉加斯",
+      "name": "古拉格斯",
       "nameEn": "Gragas",
       "display": "古拉加斯",
       "cost": 2,
@@ -1032,14 +1032,14 @@
       "icon": "icons/units/DA_Gragas19.webp",
       "traitNames": [
         "K/DA",
-        "主宰"
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "古拉加斯 古拉加斯 gragas 魔法坦克 前排 k/da 主宰"
     },
     {
       "id": "DA_Qiyana19",
-      "name": "奇亞娜",
+      "name": "姬亞娜",
       "nameEn": "Qiyana",
       "display": "奇亞娜",
       "cost": 2,
@@ -1073,8 +1073,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Qiyana19.webp",
       "traitNames": [
-        "真實傷害",
-        "非主流"
+        "True Damage",
+        "叛徒"
       ],
       "unlock": null,
       "keywords": "奇亞娜 奇亞娜 qiyana 物理戰士 前排 真實傷害 非主流"
@@ -1117,8 +1117,8 @@
       "icon": "icons/units/DA_Annie19.webp",
       "traitNames": [
         "離子火花",
-        "法師",
-        "主宰"
+        "奧術大師",
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "安妮 安妮 annie 魔法坦克 前排 離子火花 法師 主宰"
@@ -1159,8 +1159,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Tristana19.webp",
       "traitNames": [
-        "高能流行",
-        "音樂製作人"
+        "超流行",
+        "金曲製造機"
       ],
       "unlock": {
         "text": "在激活【高能流行】的情況下達成5次擊殺",
@@ -1207,14 +1207,14 @@
       "icon": "icons/units/DA_Lux19.webp",
       "traitNames": [
         "離子火花",
-        "天才"
+        "不世之才"
       ],
       "unlock": null,
       "keywords": "拉克絲 拉克絲 lux 魔法術師 後排 離子火花 天才"
     },
     {
       "id": "DA_RenataGlasc19",
-      "name": "烈娜塔·戈拉斯克",
+      "name": "睿娜妲",
       "nameEn": "Renata Glasc",
       "display": "烈娜塔·戈拉斯克",
       "cost": 2,
@@ -1249,14 +1249,14 @@
       "icon": "icons/units/DA_RenataGlasc19.webp",
       "traitNames": [
         "古典樂",
-        "編舞師"
+        "編舞者"
       ],
       "unlock": null,
       "keywords": "烈娜塔·戈拉斯克 烈娜塔·戈拉斯克 renata glasc 魔法術師 後排 古典樂 編舞師"
     },
     {
       "id": "DA_Lulu19",
-      "name": "璐璐",
+      "name": "露璐",
       "nameEn": "Lulu",
       "display": "璐璐",
       "cost": 2,
@@ -1290,8 +1290,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Lulu19.webp",
       "traitNames": [
-        "高能流行",
-        "編舞師"
+        "超流行",
+        "編舞者"
       ],
       "unlock": {
         "text": "使你的【高能流行】弈子在該羈絆激活時施放10次技能",
@@ -1337,8 +1337,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Ashe19.webp",
       "traitNames": [
-        "海之歌",
-        "迅擊鼓手"
+        "海灘流行樂",
+        "迅捷先鋒"
       ],
       "unlock": {
         "text": "1個【海之歌】弈子攜帶著2件裝備",
@@ -1350,7 +1350,7 @@
     },
     {
       "id": "DA_Samira19",
-      "name": "莎彌拉",
+      "name": "煞蜜拉",
       "nameEn": "Samira",
       "display": "莎彌拉",
       "cost": 2,
@@ -1386,8 +1386,8 @@
       "icon": "icons/units/DA_Samira19.webp",
       "traitNames": [
         "古典樂",
-        "非主流",
-        "花式射手"
+        "叛徒",
+        "炫技射手"
       ],
       "unlock": {
         "text": "2件裝備配備在1個【古典樂】、【非主流】或【花式射手】弈子身上",
@@ -1399,7 +1399,7 @@
     },
     {
       "id": "DA_SeraphineIndie19",
-      "name": "薩勒芬妮",
+      "name": "瑟菈紛",
       "nameEn": "Seraphine",
       "display": "薩勒芬妮",
       "cost": 2,
@@ -1432,7 +1432,7 @@
       "grantsUnit": true,
       "icon": "icons/units/DA_SeraphineIndie19.webp",
       "traitNames": [
-        "獨立音樂人"
+        "流浪樂手"
       ],
       "unlock": {
         "text": "在第2階段選秀前刷新4次",
@@ -1480,15 +1480,15 @@
       "icon": "icons/units/DA_Jax19.webp",
       "traitNames": [
         "電子舞曲",
-        "護衛",
-        "迅擊鼓手"
+        "保鑣",
+        "迅捷先鋒"
       ],
       "unlock": null,
       "keywords": "賈克斯 賈克斯 jax 魔法戰士 前排 電子舞曲 護衛 迅擊鼓手"
     },
     {
       "id": "DA_Renekton19",
-      "name": "雷克頓",
+      "name": "雷尼克頓",
       "nameEn": "Renekton",
       "display": "雷克頓",
       "cost": 2,
@@ -1522,7 +1522,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Renekton19.webp",
       "traitNames": [
-        "海之歌",
+        "海灘流行樂",
         "主唱"
       ],
       "unlock": null,
@@ -1565,7 +1565,7 @@
       "icon": "icons/units/DA_Evelynn19.webp",
       "traitNames": [
         "K/DA",
-        "非主流"
+        "叛徒"
       ],
       "unlock": {
         "text": "3個不同的【K/DA】或【非主流】弈子",
@@ -1577,7 +1577,7 @@
     },
     {
       "id": "DA_Viego19",
-      "name": "佛耶戈",
+      "name": "維爾戈",
       "nameEn": "Viego",
       "display": "佛耶戈",
       "cost": 3,
@@ -1613,15 +1613,15 @@
       "icon": "icons/units/DA_Viego19.webp",
       "traitNames": [
         "五殺樂隊",
-        "編舞師",
-        "舞者"
+        "編舞者",
+        "殺戮者"
       ],
       "unlock": null,
       "keywords": "佛耶戈 佛耶戈 viego 物理戰士 前排 五殺樂隊 編舞師 舞者"
     },
     {
       "id": "DA_Galio19",
-      "name": "加里奧",
+      "name": "加里歐",
       "nameEn": "Galio",
       "display": "加里奧",
       "cost": 3,
@@ -1663,7 +1663,7 @@
     },
     {
       "id": "DA_Kaisa19",
-      "name": "卡莎",
+      "name": "凱莎",
       "nameEn": "Kai'Sa",
       "display": "卡莎",
       "cost": 3,
@@ -1698,14 +1698,14 @@
       "icon": "icons/units/DA_Kaisa19.webp",
       "traitNames": [
         "K/DA",
-        "花式射手"
+        "炫技射手"
       ],
       "unlock": null,
       "keywords": "卡莎 卡莎 kai'sa 物理射手 後排 k/da 花式射手"
     },
     {
       "id": "DA_KSante19",
-      "name": "奎桑提",
+      "name": "卡桑帝",
       "nameEn": "K'Sante",
       "display": "奎桑提",
       "cost": 3,
@@ -1739,8 +1739,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_KSante19.webp",
       "traitNames": [
-        "心之鋼",
-        "護衛"
+        "心鋼之聲",
+        "保鑣"
       ],
       "unlock": null,
       "keywords": "奎桑提 奎桑提 k'sante 物理坦克 前排 心之鋼 護衛"
@@ -1782,14 +1782,14 @@
       "icon": "icons/units/DA_Bard19.webp",
       "traitNames": [
         "爵士樂",
-        "迅擊鼓手"
+        "迅捷先鋒"
       ],
       "unlock": null,
       "keywords": "巴德 巴德 bard 魔法射手 後排 爵士樂 迅擊鼓手"
     },
     {
       "id": "DA_Braum19",
-      "name": "布隆",
+      "name": "布郎姆",
       "nameEn": "Braum",
       "display": "布隆",
       "cost": 3,
@@ -1823,15 +1823,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Braum19.webp",
       "traitNames": [
-        "大觸打擊樂",
-        "主宰"
+        "IllBeats",
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "布隆 布隆 braum 魔法坦克 前排 大觸打擊樂 主宰"
     },
     {
       "id": "DA_Draven19",
-      "name": "德萊文",
+      "name": "達瑞文",
       "nameEn": "Draven",
       "display": "德萊文",
       "cost": 3,
@@ -1865,15 +1865,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Draven19.webp",
       "traitNames": [
-        "大觸打擊樂",
-        "花式射手"
+        "IllBeats",
+        "炫技射手"
       ],
       "unlock": null,
       "keywords": "德萊文 德萊文 draven 物理術師 後排 大觸打擊樂 花式射手"
     },
     {
       "id": "DA_Tibbers19",
-      "name": "提伯斯",
+      "name": "泰貝爾",
       "nameEn": "Tibbers",
       "display": "提伯斯",
       "cost": 3,
@@ -1908,7 +1908,7 @@
       "icon": "icons/units/DA_Tibbers19.webp",
       "traitNames": [
         "離子火花",
-        "護衛"
+        "保鑣"
       ],
       "unlock": {
         "text": "2星【安妮】攜帶著1件裝備",
@@ -1925,7 +1925,7 @@
     },
     {
       "id": "DA_Swain19",
-      "name": "斯維因",
+      "name": "斯溫",
       "nameEn": "Swain",
       "display": "斯維因",
       "cost": 3,
@@ -1960,8 +1960,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Swain19.webp",
       "traitNames": [
-        "搖滾惡魔",
-        "法師",
+        "搖滾樂",
+        "奧術大師",
         "主唱"
       ],
       "unlock": null,
@@ -1969,7 +1969,7 @@
     },
     {
       "id": "DA_Malzahar19",
-      "name": "瑪爾扎哈",
+      "name": "馬爾札哈",
       "nameEn": "Malzahar",
       "display": "瑪爾扎哈",
       "cost": 3,
@@ -2004,7 +2004,7 @@
       "icon": "icons/units/DA_Malzahar19.webp",
       "traitNames": [
         "作曲家",
-        "天才"
+        "不世之才"
       ],
       "unlock": null,
       "keywords": "瑪爾扎哈 瑪爾扎哈 malzahar 魔法術師 後排 作曲家 天才"
@@ -2046,16 +2046,16 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Ekko19.webp",
       "traitNames": [
-        "真實傷害",
-        "主宰",
-        "天才"
+        "True Damage",
+        "重裝戰士",
+        "不世之才"
       ],
       "unlock": null,
       "keywords": "艾克 艾克 ekko 魔法坦克 前排 真實傷害 主宰 天才"
     },
     {
       "id": "DA_Briar19",
-      "name": "貝蕾亞",
+      "name": "布蕾爾",
       "nameEn": "Briar",
       "display": "貝蕾亞",
       "cost": 3,
@@ -2090,14 +2090,14 @@
       "icon": "icons/units/DA_Briar19.webp",
       "traitNames": [
         "離子火花",
-        "舞者"
+        "殺戮者"
       ],
       "unlock": null,
       "keywords": "貝蕾亞 貝蕾亞 briar 物理刺客 切入 離子火花 舞者"
     },
     {
       "id": "DA_Senna19",
-      "name": "賽娜",
+      "name": "姍娜",
       "nameEn": "Senna",
       "display": "賽娜",
       "cost": 3,
@@ -2131,15 +2131,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Senna19.webp",
       "traitNames": [
-        "真實傷害",
-        "音樂製作人"
+        "True Damage",
+        "金曲製造機"
       ],
       "unlock": null,
       "keywords": "賽娜 賽娜 senna 物理術師 後排 真實傷害 音樂製作人"
     },
     {
       "id": "DA_Syndra19",
-      "name": "辛德拉",
+      "name": "星朵拉",
       "nameEn": "Syndra",
       "display": "辛德拉",
       "cost": 3,
@@ -2173,15 +2173,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Syndra19.webp",
       "traitNames": [
-        "海之歌",
-        "編舞師"
+        "海灘流行樂",
+        "編舞者"
       ],
       "unlock": null,
       "keywords": "辛德拉 辛德拉 syndra 魔法術師 後排 海之歌 編舞師"
     },
     {
       "id": "DA_Amumu19",
-      "name": "阿木木",
+      "name": "阿姆姆",
       "nameEn": "Amumu",
       "display": "阿木木",
       "cost": 3,
@@ -2221,7 +2221,7 @@
     },
     {
       "id": "DA_Yasuo19",
-      "name": "亞索",
+      "name": "犽宿",
       "nameEn": "Yasuo",
       "display": "亞索",
       "cost": 4,
@@ -2255,8 +2255,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Yasuo19.webp",
       "traitNames": [
-        "真實傷害",
-        "舞者"
+        "True Damage",
+        "殺戮者"
       ],
       "unlock": {
         "text": "需求等級 7 - 6獨特星級總數的【真實傷害】或【舞者】弈子",
@@ -2303,7 +2303,7 @@
       "icon": "icons/units/DA_Kayle19.webp",
       "traitNames": [
         "五殺樂隊",
-        "迅擊鼓手"
+        "迅捷先鋒"
       ],
       "unlock": {
         "text": "需求等級 7 - 4個不同的【五殺樂隊】或【迅擊鼓手】弈子",
@@ -2315,7 +2315,7 @@
     },
     {
       "id": "DA_Wukong19",
-      "name": "孫悟空",
+      "name": "悟空",
       "nameEn": "Wukong",
       "display": "孫悟空",
       "cost": 4,
@@ -2348,7 +2348,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Wukong19.webp",
       "traitNames": [
-        "國風"
+        "古風"
       ],
       "unlock": {
         "text": "在登場了【霞】的狀態下，友軍們造成25000傷害",
@@ -2407,7 +2407,7 @@
     },
     {
       "id": "DA_Yuumi19",
-      "name": "悠米",
+      "name": "悠咪",
       "nameEn": "Yuumi",
       "display": "悠米",
       "cost": 4,
@@ -2441,15 +2441,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Yuumi19.webp",
       "traitNames": [
-        "大觸打擊樂",
-        "安可"
+        "IllBeats",
+        "要不要來首安可曲"
       ],
       "unlock": null,
       "keywords": "悠米 悠米 yuumi 魔法術師 後排 大觸打擊樂 安可"
     },
     {
       "id": "DA_Zac19",
-      "name": "扎克",
+      "name": "札克",
       "nameEn": "Zac",
       "display": "扎克",
       "cost": 4,
@@ -2483,8 +2483,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Zac19.webp",
       "traitNames": [
-        "海之歌",
-        "主宰"
+        "海灘流行樂",
+        "重裝戰士"
       ],
       "unlock": {
         "text": "需求等級 7 - 5個不同的【海之歌】或【主宰】弈子",
@@ -2496,7 +2496,7 @@
     },
     {
       "id": "DA_Alune19",
-      "name": "拉露恩",
+      "name": "亞盧妮",
       "nameEn": "Alune",
       "display": "拉露恩",
       "cost": 4,
@@ -2531,9 +2531,9 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Alune19.webp",
       "traitNames": [
-        "心之鋼",
+        "心鋼之聲",
         "經紀人",
-        "天才"
+        "不世之才"
       ],
       "unlock": {
         "text": "需求等級 7 - 4個不同的【心之鋼】或【天才】弈子",
@@ -2545,7 +2545,7 @@
     },
     {
       "id": "DA_Graves19",
-      "name": "格雷福斯",
+      "name": "葛雷夫",
       "nameEn": "Graves",
       "display": "格雷福斯",
       "cost": 4,
@@ -2579,8 +2579,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Graves19.webp",
       "traitNames": [
-        "海之歌",
-        "非主流"
+        "海灘流行樂",
+        "叛徒"
       ],
       "unlock": null,
       "keywords": "格雷福斯 格雷福斯 graves 物理戰士 中排 海之歌 非主流"
@@ -2622,14 +2622,14 @@
       "icon": "icons/units/DA_Mel19.webp",
       "traitNames": [
         "R&B",
-        "法師"
+        "奧術大師"
       ],
       "unlock": null,
       "keywords": "梅爾 梅爾 mel 魔法術師 後排 r&b 法師"
     },
     {
       "id": "DA_Yone19",
-      "name": "永恩",
+      "name": "犽凝",
       "nameEn": "Yone",
       "display": "永恩",
       "cost": 4,
@@ -2663,8 +2663,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Yone19.webp",
       "traitNames": [
-        "心之鋼",
-        "舞者"
+        "心鋼之聲",
+        "殺戮者"
       ],
       "unlock": null,
       "keywords": "永恩 永恩 yone 物理戰士 前排 心之鋼 舞者"
@@ -2705,8 +2705,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Locke19.webp",
       "traitNames": [
-        "搖滾惡魔",
-        "迅擊鼓手"
+        "搖滾樂",
+        "迅捷先鋒"
       ],
       "unlock": null,
       "keywords": "洛克 洛克 locke 魔法刺客 切入 搖滾惡魔 迅擊鼓手"
@@ -2748,7 +2748,7 @@
       "icon": "icons/units/DA_Jhin19.webp",
       "traitNames": [
         "古典樂",
-        "安可"
+        "要不要來首安可曲"
       ],
       "unlock": null,
       "keywords": "燼 燼 jhin 物理專家 後排 古典樂 安可"
@@ -2789,15 +2789,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Garen19.webp",
       "traitNames": [
-        "合成器浪潮",
-        "編舞師"
+        "合成波",
+        "編舞者"
       ],
       "unlock": null,
       "keywords": "蓋倫 蓋倫 garen 物理坦克 前排 合成器浪潮 編舞師"
     },
     {
       "id": "DA_Yorick19",
-      "name": "約裡克",
+      "name": "約瑞科",
       "nameEn": "Yorick",
       "display": "約裡克",
       "cost": 4,
@@ -2832,14 +2832,14 @@
       "icon": "icons/units/DA_Yorick19.webp",
       "traitNames": [
         "五殺樂隊",
-        "主宰"
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "約裡克 約裡克 yorick 魔法坦克 前排 五殺樂隊 主宰"
     },
     {
       "id": "DA_Leona19",
-      "name": "蕾歐娜",
+      "name": "雷歐娜",
       "nameEn": "Leona",
       "display": "蕾歐娜",
       "cost": 4,
@@ -2875,7 +2875,7 @@
       "icon": "icons/units/DA_Leona19.webp",
       "traitNames": [
         "K/DA",
-        "護衛",
+        "保鑣",
         "經紀人"
       ],
       "unlock": null,
@@ -2883,7 +2883,7 @@
     },
     {
       "id": "DA_Vayne19",
-      "name": "薇恩",
+      "name": "汎",
       "nameEn": "Vayne",
       "display": "薇恩",
       "cost": 4,
@@ -2917,8 +2917,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Vayne19.webp",
       "traitNames": [
-        "搖滾惡魔",
-        "花式射手"
+        "搖滾樂",
+        "炫技射手"
       ],
       "unlock": {
         "text": "需求等級 7 - 5獨特星級總數的【搖滾惡魔】或【花式射手】",
@@ -2930,7 +2930,7 @@
     },
     {
       "id": "DA_Jinx19",
-      "name": "金克絲",
+      "name": "吉茵珂絲",
       "nameEn": "Jinx",
       "display": "金克絲",
       "cost": 4,
@@ -2965,7 +2965,7 @@
       "icon": "icons/units/DA_Jinx19.webp",
       "traitNames": [
         "離子火花",
-        "音樂製作人"
+        "金曲製造機"
       ],
       "unlock": {
         "text": "需求等級 7 - 3件裝備配備在1個【離子火花】或【音樂製作人】弈子身上",
@@ -2977,7 +2977,7 @@
     },
     {
       "id": "DA_Thresh19",
-      "name": "錘石",
+      "name": "瑟雷西",
       "nameEn": "Thresh",
       "display": "錘石",
       "cost": 4,
@@ -3024,7 +3024,7 @@
     },
     {
       "id": "DA_Alistar19",
-      "name": "阿利斯塔",
+      "name": "亞歷斯塔",
       "nameEn": "Alistar",
       "display": "阿利斯塔",
       "cost": 4,
@@ -3069,7 +3069,7 @@
     },
     {
       "id": "DA_Ahri19",
-      "name": "阿狸",
+      "name": "阿璃",
       "nameEn": "Ahri",
       "display": "阿狸",
       "cost": 4,
@@ -3104,14 +3104,14 @@
       "icon": "icons/units/DA_Ahri19.webp",
       "traitNames": [
         "K/DA",
-        "編舞師"
+        "編舞者"
       ],
       "unlock": null,
       "keywords": "阿狸 阿狸 ahri 魔法術師 後排 k/da 編舞師"
     },
     {
       "id": "DA_Aurora19",
-      "name": "阿蘿拉",
+      "name": "歐羅拉",
       "nameEn": "Aurora",
       "display": "阿蘿拉",
       "cost": 4,
@@ -3146,14 +3146,14 @@
       "icon": "icons/units/DA_Aurora19.webp",
       "traitNames": [
         "離子火花",
-        "非主流"
+        "叛徒"
       ],
       "unlock": null,
       "keywords": "阿蘿拉 阿蘿拉 aurora 魔法術師 後排 離子火花 非主流"
     },
     {
       "id": "DA_Xayah19",
-      "name": "霞",
+      "name": "剎雅",
       "nameEn": "Xayah",
       "display": "霞",
       "cost": 4,
@@ -3187,8 +3187,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Xayah19.webp",
       "traitNames": [
-        "國風",
-        "音樂製作人"
+        "古風",
+        "金曲製造機"
       ],
       "unlock": null,
       "keywords": "霞 霞 xayah 物理術師 後排 國風 音樂製作人"
@@ -3229,7 +3229,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Nunu19.webp",
       "traitNames": [
-        "迪斯科",
+        "迪斯可",
         "主唱"
       ],
       "unlock": null,
@@ -3237,7 +3237,7 @@
     },
     {
       "id": "DA_Aphelios19",
-      "name": "厄斐琉斯",
+      "name": "亞菲利歐",
       "nameEn": "Aphelios",
       "display": "厄斐琉斯",
       "cost": 5,
@@ -3270,7 +3270,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Aphelios19.webp",
       "traitNames": [
-        "心之鋼"
+        "心鋼之聲"
       ],
       "unlock": {
         "text": "2星【拉露恩】或【永恩】",
@@ -3291,7 +3291,7 @@
     },
     {
       "id": "DA_MissFortune19",
-      "name": "厄運小姐",
+      "name": "好運姐",
       "nameEn": "Miss Fortune",
       "display": "厄運小姐",
       "cost": 5,
@@ -3325,15 +3325,15 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_MissFortune19.webp",
       "traitNames": [
-        "8比特",
-        "音樂製作人"
+        "8位元",
+        "金曲製造機"
       ],
       "unlock": null,
       "keywords": "厄運小姐 厄運小姐 miss fortune 物理術師 後排 8比特 音樂製作人"
     },
     {
       "id": "DA_Taliyah19",
-      "name": "塔莉埡",
+      "name": "塔莉雅",
       "nameEn": "Taliyah",
       "display": "塔莉埡",
       "cost": 5,
@@ -3367,8 +3367,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Taliyah19.webp",
       "traitNames": [
-        "海之歌",
-        "安可"
+        "海灘流行樂",
+        "要不要來首安可曲"
       ],
       "unlock": {
         "text": "每個費用的1個弈子在開戰時位於【海之歌】格子內",
@@ -3415,14 +3415,14 @@
       "icon": "icons/units/DA_Nidalee19.webp",
       "traitNames": [
         "馬里亞奇",
-        "編舞師"
+        "編舞者"
       ],
       "unlock": null,
       "keywords": "奈德麗 奈德麗 nidalee 魔法戰士 後排 馬里亞奇 編舞師"
     },
     {
       "id": "DA_TwistedFate19",
-      "name": "崔斯特",
+      "name": "逆命",
       "nameEn": "Twisted Fate",
       "display": "崔斯特",
       "cost": 5,
@@ -3457,14 +3457,14 @@
       "icon": "icons/units/DA_TwistedFate19.webp",
       "traitNames": [
         "探戈",
-        "花式射手"
+        "炫技射手"
       ],
       "unlock": null,
       "keywords": "崔斯特 崔斯特 twisted fate 魔法射手 後排 探戈 花式射手"
     },
     {
       "id": "DA_Vladimir19",
-      "name": "弗拉基米爾",
+      "name": "弗拉迪米爾",
       "nameEn": "Vladimir",
       "display": "弗拉基米爾",
       "cost": 5,
@@ -3499,7 +3499,7 @@
       "icon": "icons/units/DA_Vladimir19.webp",
       "traitNames": [
         "古典樂",
-        "法師"
+        "奧術大師"
       ],
       "unlock": {
         "text": "需求等級 8 - 僅1個弈子處在戰場的前兩排",
@@ -3511,7 +3511,7 @@
     },
     {
       "id": "DA_Teemo19",
-      "name": "提莫",
+      "name": "提摩",
       "nameEn": "Teemo",
       "display": "提莫",
       "cost": 5,
@@ -3545,8 +3545,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Teemo19.webp",
       "traitNames": [
-        "高能流行",
-        "氣氛大王"
+        "超流行",
+        "熱潮製造者"
       ],
       "unlock": {
         "text": "收集900 來自【高能流行】的【熱度】",
@@ -3591,7 +3591,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_LeeSin19.webp",
       "traitNames": [
-        "國風"
+        "古風"
       ],
       "unlock": {
         "text": "在登場了【霞】的狀態下造成40玩家傷害",
@@ -3608,7 +3608,7 @@
     },
     {
       "id": "DA_Gwen19",
-      "name": "格溫",
+      "name": "關",
       "nameEn": "Gwen",
       "display": "格溫",
       "cost": 5,
@@ -3643,7 +3643,7 @@
       "icon": "icons/units/DA_Gwen19.webp",
       "traitNames": [
         "離子火花",
-        "靈羅吉他"
+        "風之女神"
       ],
       "unlock": {
         "text": "【離子火花粉絲】熱情應援250次",
@@ -3655,7 +3655,7 @@
     },
     {
       "id": "DA_Zeri19",
-      "name": "澤麗",
+      "name": "婕莉",
       "nameEn": "Zeri",
       "display": "澤麗",
       "cost": 5,
@@ -3690,7 +3690,7 @@
       "icon": "icons/units/DA_Zeri19.webp",
       "traitNames": [
         "哥特",
-        "迅擊鼓手"
+        "迅捷先鋒"
       ],
       "unlock": null,
       "keywords": "澤麗 澤麗 zeri 物理術師 後排 哥特 迅擊鼓手"
@@ -3731,8 +3731,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Pyke19.webp",
       "traitNames": [
-        "搖滾惡魔",
-        "非主流"
+        "搖滾樂",
+        "叛徒"
       ],
       "unlock": {
         "text": "需求等級 7 - 戰鬥結束時擁有85或更多金幣",
@@ -3744,7 +3744,7 @@
     },
     {
       "id": "DA_Rell19",
-      "name": "芮爾",
+      "name": "銳兒",
       "nameEn": "Rell",
       "display": "芮爾",
       "cost": 5,
@@ -3786,7 +3786,7 @@
     },
     {
       "id": "DA_Mordekaiser19",
-      "name": "莫德凱撒",
+      "name": "魔鬥凱薩",
       "nameEn": "Mordekaiser",
       "display": "莫德凱撒",
       "cost": 5,
@@ -3865,7 +3865,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_DrMundo19.webp",
       "traitNames": [
-        "唱片大亨",
+        "經紀人",
         "經紀人"
       ],
       "unlock": null,
@@ -3873,7 +3873,7 @@
     },
     {
       "id": "DA_Vi19",
-      "name": "蔚",
+      "name": "菲艾",
       "nameEn": "Vi",
       "display": "蔚",
       "cost": 5,
@@ -3908,14 +3908,14 @@
       "icon": "icons/units/DA_Vi19.webp",
       "traitNames": [
         "電子舞曲",
-        "主宰"
+        "重裝戰士"
       ],
       "unlock": null,
       "keywords": "蔚 蔚 vi 物理戰士 前排 電子舞曲 主宰"
     },
     {
       "id": "DA_Janna19",
-      "name": "迦娜",
+      "name": "珍娜",
       "nameEn": "Janna",
       "display": "迦娜",
       "cost": 5,
@@ -3950,9 +3950,9 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Janna19.webp",
       "traitNames": [
-        "風仙子",
-        "國風",
-        "天才"
+        "風之女神",
+        "古風",
+        "不世之才"
       ],
       "unlock": {
         "text": "在登場了【霞】的狀態下賺取25利息",
@@ -3969,7 +3969,7 @@
     },
     {
       "id": "DA_AkaliKDA19",
-      "name": "阿卡麗",
+      "name": "阿卡莉",
       "nameEn": "Akali",
       "display": "阿卡麗·K/DA",
       "cost": 5,
@@ -4014,7 +4014,7 @@
     },
     {
       "id": "DA_Akali_TrueDamage19",
-      "name": "阿卡麗",
+      "name": "阿卡莉",
       "nameEn": "Akali",
       "display": "阿卡麗·真實傷害",
       "cost": 5,
@@ -4048,7 +4048,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Akali_TrueDamage19.webp",
       "traitNames": [
-        "真實傷害",
+        "True Damage",
         "說唱女王"
       ],
       "unlock": {
@@ -4061,7 +4061,7 @@
     },
     {
       "id": "DA_Smeech19",
-      "name": "史密奇",
+      "name": "斯米奇",
       "nameEn": "Smeech",
       "display": "史密奇",
       "cost": 7,
@@ -4096,7 +4096,7 @@
       "icon": "icons/units/DA_Smeech19.webp",
       "traitNames": [
         "爵士樂",
-        "舞者"
+        "殺戮者"
       ],
       "unlock": {
         "text": "需求等級 9 - 激活9個及以上的非單人羈絆",
@@ -4108,7 +4108,7 @@
     },
     {
       "id": "DA_Sona19",
-      "name": "娑娜",
+      "name": "索娜",
       "nameEn": "Sona",
       "display": "娑娜",
       "cost": 7,
@@ -4142,7 +4142,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Sona19.webp",
       "traitNames": [
-        "音樂總監",
+        "製作人",
         "合奏"
       ],
       "unlock": {
@@ -4155,7 +4155,7 @@
     },
     {
       "id": "DA_Rakan19",
-      "name": "洛",
+      "name": "銳空",
       "nameEn": "Rakan",
       "display": "洛",
       "cost": 7,
@@ -4189,8 +4189,8 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_Rakan19.webp",
       "traitNames": [
-        "幻翎BOYS",
-        "編舞師"
+        "男團",
+        "編舞者"
       ],
       "unlock": {
         "text": "在8級及以上連續贏得4場戰鬥, 在8級及以上連續輸掉3場戰鬥",
@@ -4202,7 +4202,7 @@
     },
     {
       "id": "DA_BaronNashor19",
-      "name": "納什男爵",
+      "name": "巴龍納什",
       "nameEn": "Baron Nashor",
       "display": "納什男爵",
       "cost": 7,
@@ -4235,7 +4235,7 @@
       "grantsUnit": false,
       "icon": "icons/units/DA_BaronNashor19.webp",
       "traitNames": [
-        "一隻怪樂團"
+        "一怪樂團"
       ],
       "unlock": {
         "text": "集齊全部5個男爵樂團成員。使用你最強大的那個【瑪爾扎哈】造成60000傷害",
@@ -4439,7 +4439,7 @@
     },
     {
       "id": "DA_Heavenscale19",
-      "name": "國風",
+      "name": "古風",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4478,7 +4478,7 @@
     },
     {
       "id": "DA_Illbeats19",
-      "name": "大觸打擊樂",
+      "name": "IllBeats",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4517,7 +4517,7 @@
     },
     {
       "id": "DA_Heartsteel19",
-      "name": "心之鋼",
+      "name": "心鋼之聲",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4566,7 +4566,7 @@
     },
     {
       "id": "DA_DemonVision19",
-      "name": "搖滾惡魔",
+      "name": "搖滾樂",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4615,7 +4615,7 @@
     },
     {
       "id": "DA_OceanSong19",
-      "name": "海之歌",
+      "name": "海灘流行樂",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4720,7 +4720,7 @@
     },
     {
       "id": "DA_TrueDamage19",
-      "name": "真實傷害",
+      "name": "True Damage",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4806,7 +4806,7 @@
     },
     {
       "id": "DA_GlitterBomb19",
-      "name": "高能流行",
+      "name": "超流行",
       "type": "origin",
       "kind": "band",
       "countMode": "units",
@@ -4898,7 +4898,7 @@
     },
     {
       "id": "DA_Juggernaut19",
-      "name": "主宰",
+      "name": "重裝戰士",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -4942,7 +4942,7 @@
     },
     {
       "id": "DA_Hitmaker19",
-      "name": "音樂製作人",
+      "name": "金曲製造機",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5005,7 +5005,7 @@
     },
     {
       "id": "DA_Prodigy19",
-      "name": "天才",
+      "name": "不世之才",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5053,7 +5053,7 @@
     },
     {
       "id": "DA_Encore19",
-      "name": "安可",
+      "name": "要不要來首安可曲",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5088,7 +5088,7 @@
     },
     {
       "id": "DA_Bodyguard19",
-      "name": "護衛",
+      "name": "保鑣",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5130,7 +5130,7 @@
     },
     {
       "id": "DA_Arcanist19",
-      "name": "法師",
+      "name": "奧術大師",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5210,7 +5210,7 @@
     },
     {
       "id": "DA_Choreographer19",
-      "name": "編舞師",
+      "name": "編舞者",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5260,7 +5260,7 @@
     },
     {
       "id": "DA_Mosher19",
-      "name": "舞者",
+      "name": "殺戮者",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5303,7 +5303,7 @@
     },
     {
       "id": "DA_Trickshot19",
-      "name": "花式射手",
+      "name": "炫技射手",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5344,7 +5344,7 @@
     },
     {
       "id": "DA_Swiftstriker19",
-      "name": "迅擊鼓手",
+      "name": "迅捷先鋒",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5394,7 +5394,7 @@
     },
     {
       "id": "DA_Renegade19",
-      "name": "非主流",
+      "name": "叛徒",
       "type": "class",
       "kind": "class",
       "countMode": "units",
@@ -5442,7 +5442,7 @@
     },
     {
       "id": "DA_MissFortune19_UniqueTrait",
-      "name": "8比特",
+      "name": "8位元",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5464,7 +5464,7 @@
     },
     {
       "id": "DA_BaronNashor19_UniqueTrait",
-      "name": "一隻怪樂團",
+      "name": "一怪樂團",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5530,7 +5530,7 @@
     },
     {
       "id": "DA_Garen19_UniqueTrait",
-      "name": "合成器浪潮",
+      "name": "合成波",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5574,7 +5574,7 @@
     },
     {
       "id": "DA_DrMundo19_UniqueTrait",
-      "name": "唱片大亨",
+      "name": "經紀人",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5596,7 +5596,7 @@
     },
     {
       "id": "DA_Rakan19_UniqueTrait",
-      "name": "幻翎BOYS",
+      "name": "男團",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5662,7 +5662,7 @@
     },
     {
       "id": "DA_Teemo19_UniqueTrait",
-      "name": "氣氛大王",
+      "name": "熱潮製造者",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5684,7 +5684,7 @@
     },
     {
       "id": "DA_Gwen19_UniqueTrait",
-      "name": "靈羅吉他",
+      "name": "風之女神",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5706,7 +5706,7 @@
     },
     {
       "id": "DA_Seraphine19_IndieTrait",
-      "name": "獨立音樂人",
+      "name": "流浪樂手",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5772,7 +5772,7 @@
     },
     {
       "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯科",
+      "name": "迪斯可",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5794,7 +5794,7 @@
     },
     {
       "id": "DA_Sona19_UniqueTrait",
-      "name": "音樂總監",
+      "name": "製作人",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
@@ -5816,7 +5816,7 @@
     },
     {
       "id": "DA_Janna19_UniqueTrait",
-      "name": "風仙子",
+      "name": "風之女神",
       "type": "origin",
       "kind": "solo",
       "countMode": "units",
