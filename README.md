@@ -1,2 +1,17 @@
 # TFT-Duo-GoGo
-A React/Vite recreation of the TFT duo board app
+
+A Vite recreation of the TFT duo board app.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
