@@ -524,6 +524,11 @@ function CraftPage({database}) {
   const baseItems=database.items.filter(item=>item.kind==='basic')
   const recipes=database.items.filter(item=>item.kind==='normal' && item.buildsFrom?.length===2)
   const specialRecipes=database.items.filter(item=>item.kind!=='normal' && item.buildsFrom?.length===2)
+  const traitById=new Map(database.traits.map(trait=>[trait.id,trait]))
+  const classEmblemRecipes=database.items.filter(item=>{
+    const trait=traitById.get(item.trait)
+    return item.kind==='emblem' && item.buildsFrom?.length===2 && trait?.type==='class'
+  })
   const targetItem=target ? database.items.find(item=>item.id===target) : null
   const normalBases=baseItems.filter(item=>['DA_Component_RecurveBow','DA_Component_TearOfTheGoddess','DA_Component_GiantsBelt','DA_Component_SparringGloves','DA_Component_NeedlesslyLargeRod','DA_Component_BFSword','DA_Component_NegatronCloak','DA_Component_ChainVest'].includes(item.id))
   const normalRecipes=new Map(recipes.map(item=>[item.buildsFrom.slice().sort().join('|'),item]))
@@ -561,7 +566,7 @@ function CraftPage({database}) {
       <Panel title="反向查詢" subtitle="選擇成品裝備查看材料">
         <select className="target-select" value={target} onChange={e=>setTarget(e.target.value)}>
           <option value="">選擇成品裝備</option>
-          {recipes.map(item=><option value={item.id} key={item.id}>{item.name}</option>)}
+          {[...recipes,...classEmblemRecipes].map(item=><option value={item.id} key={item.id}>{item.name}</option>)}
         </select>
         {targetItem&&<div className="reverse-result">
           {reverse.map(item=><div key={item.id}>{item.icon&&<img src={assetUrl(item.icon)} alt={item.name}/>}<span>{item.name}</span></div>)}
@@ -580,6 +585,20 @@ function CraftPage({database}) {
             <span>=</span>
             {item.icon&&<img src={assetUrl(item.icon)} alt={item.name}/>}
             <b>{item.name}</b>
+          </button>
+        })}
+      </div>
+    </Panel>
+    <Panel title="職業徽章合成公式" subtitle={`Set 19 共 ${classEmblemRecipes.length} 種，可由平底鍋搭配一件基礎裝備合成`}>
+      <div className="recipe-grid">
+        {classEmblemRecipes.map(item=>{
+          const parts=item.buildsFrom.map(id=>itemMap.get(id)).filter(Boolean)
+          const trait=traitById.get(item.trait)
+          return <button className="recipe-card class-emblem-recipe" key={item.id} onClick={()=>setTarget(item.id)}>
+            <div>{parts.map(part=><img key={part.id} src={assetUrl(part.icon)} alt={part.name} title={part.name}/>)}</div>
+            <span>=</span>
+            {item.icon&&<img src={assetUrl(item.icon)} alt={item.name} title={item.name}/>}
+            <b>{trait?.name || item.name.replace(/紋章$/,'')} 職業徽章</b>
           </button>
         })}
       </div>
