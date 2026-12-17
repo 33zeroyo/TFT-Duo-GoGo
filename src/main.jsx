@@ -12,7 +12,7 @@ function readSaved(key, fallback) {
 
 function assetUrl(icon) {
   if (!icon) return ''
-  return `/assets/set19/${icon.replace(/^icons\//, '')}`
+  return `${import.meta.env.BASE_URL}assets/set19/${icon.replace(/^icons\//, '')}`
 }
 
 function itemDisplayName(item) {
@@ -65,7 +65,7 @@ function App() {
   useEffect(() => {
     async function load() {
       try {
-        const response = await fetch('/data/set19-tw.json',{cache:'no-store'})
+        const response = await fetch(`${import.meta.env.BASE_URL}data/set19-tw.json`,{cache:'no-store'})
         if (!response.ok) throw new Error(`資料載入失敗（HTTP ${response.status}）`)
         const data = await response.json()
         const unitCount = data.units?.length || 0

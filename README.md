@@ -2,6 +2,8 @@
 
 獨立開發的 TFT 雙人戰術工作台。
 
+公開網站：https://33zeroyo.github.io/TFT-Duo-GoGo/
+
 ## 功能
 
 - 雙人房間代碼與需求即時同步
@@ -20,6 +22,8 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+推送至 `main` 會自動建置並部署到 GitHub Pages。
 
 ## 資料同步
 
